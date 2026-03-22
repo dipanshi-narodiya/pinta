@@ -1,0 +1,41 @@
+{
+  "__INSTRUCTIONS__": "Replace this entire file with your real google-services.json downloaded from Firebase Console",
+  "__STEPS__": [
+    "1. Go to https://console.firebase.google.com",
+    "2. Create a new project named 'Pinta'",
+    "3. Click 'Add app' > Android",
+    "4. Enter package name: com.pinta.app",
+    "5. Download google-services.json",
+    "6. Replace this file with the downloaded one",
+    "7. Enable Authentication > Email/Password in Firebase Console",
+    "8. Create Firestore Database in production mode",
+    "9. Enable Firebase Storage",
+    "10. Add Firestore security rules (see FIREBASE_SETUP.md)"
+  ],
+  "project_info": {
+    "project_number": "YOUR_PROJECT_NUMBER",
+    "project_id": "YOUR_PROJECT_ID",
+    "storage_bucket": "YOUR_PROJECT_ID.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:YOUR_NUMBER:android:YOUR_HASH",
+        "android_client_info": {
+          "package_name": "com.pinta.app"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "YOUR_API_KEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

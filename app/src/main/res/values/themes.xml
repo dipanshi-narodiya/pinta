@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base application theme -->
+    <style name="Theme.Pinta" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/pinta_red</item>
+        <item name="colorOnPrimary">@color/pinta_white</item>
+        <item name="colorPrimaryContainer">@color/md_theme_light_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_light_onPrimaryContainer</item>
+        <item name="colorSecondary">@color/md_theme_light_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_light_onSecondary</item>
+        <item name="android:colorBackground">@color/pinta_background</item>
+        <item name="colorSurface">@color/pinta_surface</item>
+        <item name="colorOnSurface">@color/pinta_black</item>
+        <item name="colorError">@color/color_error</item>
+        <item name="android:statusBarColor">@color/pinta_white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/pinta_white</item>
+        <!-- Shape -->
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.Pinta.Large</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Pinta.Medium</item>
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.Pinta.Small</item>
+    </style>
+
+    <!-- Splash theme -->
+    <style name="Theme.Pinta.Splash" parent="Theme.Pinta">
+        <item name="android:statusBarColor">@color/pinta_red</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/pinta_red</item>
+    </style>
+
+    <!-- UCrop theme -->
+    <style name="Theme.Pinta.UCrop" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/pinta_red</item>
+        <item name="colorPrimaryDark">@color/pinta_red_dark</item>
+        <item name="colorAccent">@color/pinta_red</item>
+        <item name="android:statusBarColor">@color/pinta_red_dark</item>
+    </style>
+
+    <!-- Shapes -->
+    <style name="ShapeAppearance.Pinta.Large" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Pinta.Medium" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Pinta.Small" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+
+    <!-- Button styles -->
+    <style name="Widget.Pinta.Button.Red" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/pinta_red</item>
+        <item name="android:textColor">@color/pinta_white</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+    </style>
+
+    <style name="Widget.Pinta.Button.Outline" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/pinta_divider</item>
+        <item name="cornerRadius">24dp</item>
+    </style>
+
+    <!-- Tab Layout -->
+    <style name="Widget.Pinta.TabLayout" parent="Widget.Material3.TabLayout">
+        <item name="tabIndicatorColor">@color/pinta_red</item>
+        <item name="tabSelectedTextColor">@color/pinta_red</item>
+        <item name="tabTextColor">@color/pinta_gray</item>
+        <item name="tabIndicatorFullWidth">false</item>
+        <item name="tabMode">fixed</item>
+    </style>
+
+    <!-- Chip style -->
+    <style name="Widget.Pinta.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/pinta_light_gray</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="chipCornerRadius">20dp</item>
+    </style>
+
+    <!-- Bottom Navigation -->
+    <style name="Widget.Pinta.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="itemIconTint">@color/bottom_nav_color</item>
+        <item name="itemTextColor">@color/bottom_nav_color</item>
+        <item name="itemActiveIndicatorColor">@color/pinta_red_light</item>
+    </style>
+
+    <!-- Shimmer item -->
+    <style name="ShimmerTheme" parent="">
+        <item name="shimmer_colored">true</item>
+        <item name="shimmer_base_color">@color/pinta_light_gray</item>
+        <item name="shimmer_highlight_color">@color/pinta_white</item>
+    </style>
+
+</resources>

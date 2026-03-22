@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pinta Brand Colors -->
+    <color name="pinta_red">#E60023</color>
+    <color name="pinta_red_dark">#AD081B</color>
+    <color name="pinta_red_light">#FF4D6A</color>
+
+    <!-- Neutral -->
+    <color name="pinta_black">#111111</color>
+    <color name="pinta_dark_gray">#333333</color>
+    <color name="pinta_gray">#767676</color>
+    <color name="pinta_light_gray">#EFEFEF</color>
+    <color name="pinta_white">#FFFFFF</color>
+    <color name="pinta_background">#F5F5F5</color>
+    <color name="pinta_surface">#FFFFFF</color>
+    <color name="pinta_divider">#E0E0E0</color>
+
+    <!-- Semantic -->
+    <color name="color_saved">#4CAF50</color>
+    <color name="color_error">#B00020</color>
+    <color name="color_overlay">#66000000</color>
+
+    <!-- Material3 seed -->
+    <color name="md_theme_light_primary">#E60023</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#FFD9DC</color>
+    <color name="md_theme_light_onPrimaryContainer">#40000A</color>
+    <color name="md_theme_light_secondary">#775658</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_background">#FFFBFF</color>
+    <color name="md_theme_light_onBackground">#201A1A</color>
+    <color name="md_theme_light_surface">#FFFBFF</color>
+    <color name="md_theme_light_onSurface">#201A1A</color>
+</resources>

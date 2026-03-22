@@ -1,0 +1,10 @@
+## This file must NOT be checked into source control.
+## It contains your local Android SDK path.
+## Android Studio generates this file automatically.
+
+# Replace with your actual SDK path:
+# Windows: sdk.dir=C\:\\Users\\YourName\\AppData\\Local\\Android\\Sdk
+# Mac:     sdk.dir=/Users/YourName/Library/Android/sdk
+# Linux:   sdk.dir=/home/YourName/Android/Sdk
+
+sdk.dir=/path/to/your/Android/Sdk

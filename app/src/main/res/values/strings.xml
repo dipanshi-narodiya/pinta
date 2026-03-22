@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pinta</string>
+    <string name="login">Login</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="create_account">Create Account</string>
+    <string name="welcome_back">Welcome back</string>
+    <string name="discover_ideas">Discover ideas</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="follow">Follow</string>
+    <string name="following">Following</string>
+    <string name="followers">Followers</string>
+    <string name="pins">Pins</string>
+    <string name="boards">Boards</string>
+    <string name="create_pin">Create Pin</string>
+    <string name="add_image">Tap to add image</string>
+    <string name="title">Title</string>
+    <string name="description">Description</string>
+    <string name="link">Link (optional)</string>
+    <string name="add_tags">Add tags</string>
+    <string name="search_hint">Search Pinta</string>
+    <string name="comments">Comments</string>
+    <string name="add_comment">Add a comment…</string>
+    <string name="trending">Trending</string>
+    <string name="home">Home</string>
+    <string name="explore">Explore</string>
+    <string name="notifications">Notifications</string>
+    <string name="profile">Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="bio">Bio</string>
+    <string name="website">Website</string>
+</resources>
